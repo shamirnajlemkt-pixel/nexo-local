@@ -1,0 +1,808 @@
+/* bricolage-grotesque-vietnamese-wght-normal */
+@font-face {
+  font-family: 'Bricolage Grotesque Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url(/nexo-local/_astro/bricolage-grotesque-vietnamese-wght-normal.BUzh504Q.woff2) format('woff2-variations');
+  unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;
+}
+
+/* bricolage-grotesque-latin-ext-wght-normal */
+@font-face {
+  font-family: 'Bricolage Grotesque Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url(/nexo-local/_astro/bricolage-grotesque-latin-ext-wght-normal.CcLUaPy7.woff2) format('woff2-variations');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* bricolage-grotesque-latin-wght-normal */
+@font-face {
+  font-family: 'Bricolage Grotesque Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url(/nexo-local/_astro/bricolage-grotesque-latin-wght-normal.DLoelf7F.woff2) format('woff2-variations');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}/* atkinson-hyperlegible-next-latin-ext-wght-normal */
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url(/nexo-local/_astro/atkinson-hyperlegible-next-latin-ext-wght-normal.C6vrW8VD.woff2) format('woff2-variations');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* atkinson-hyperlegible-next-latin-wght-normal */
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url(/nexo-local/_astro/atkinson-hyperlegible-next-latin-wght-normal.BcXVPD7q.woff2) format('woff2-variations');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}:root {
+        --papel: #e8eeeb;
+        --papel-2: #dfe7e3;
+        --grafito: #1e2326;
+        --grafito-suave: #4a5358;
+        --tinta: #1d3d8f;
+        --renglon: #a9bcb4;
+        --timbre: #a3245e;
+        --blanco: #ffffff;
+
+        /* Puente con los componentes compartidos (CTAWhatsApp) */
+        --c-acento: var(--tinta);
+        --c-acento-ink: var(--blanco);
+        --c-acento-rgb: 29 61 143;
+        --f-body: 'Atkinson Hyperlegible Next Variable', 'Atkinson Hyperlegible', system-ui, sans-serif;
+        --f-display: 'Bricolage Grotesque Variable', 'Arial Narrow', sans-serif;
+        --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+        --dur-hover: 160ms;
+
+        --wrap: 1180px;
+        --gutter: clamp(1.25rem, 4vw, 2.5rem);
+        --s-section: clamp(4.5rem, 10vw, 8rem);
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      html {
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        background: var(--papel);
+        color: var(--grafito);
+        font-family: var(--f-body);
+        font-size: 1.0625rem;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--f-display);
+        font-optical-sizing: auto;
+        font-weight: 700;
+        line-height: 1.02;
+        letter-spacing: -0.02em;
+        margin: 0;
+        text-wrap: balance;
+      }
+      h2 {
+        font-size: clamp(1.9rem, 5vw, 3rem);
+      }
+      p {
+        margin: 0;
+        max-width: 62ch;
+      }
+      a {
+        color: inherit;
+      }
+      .wrap {
+        width: 100%;
+        max-width: var(--wrap);
+        margin-inline: auto;
+        padding-inline: var(--gutter);
+      }
+      .seccion {
+        padding-block: var(--s-section);
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        padding: 0.8rem 1.4rem;
+        border-radius: 10px;
+        background: var(--tinta);
+        color: var(--blanco);
+        font-family: var(--f-body);
+        font-weight: 700;
+        font-size: 1.0625rem;
+        text-decoration: none;
+        transition:
+          transform var(--dur-hover) var(--ease-out),
+          background-color var(--dur-hover) ease;
+      }
+      .btn:active {
+        transform: scale(0.97);
+      }
+      @media (hover: hover) and (pointer: fine) {
+        .btn:hover {
+          background: #16316f;
+        }
+      }
+      .enlace {
+        font-weight: 700;
+        color: var(--tinta);
+        text-decoration: underline;
+        text-decoration-thickness: 2px;
+        text-underline-offset: 0.25em;
+      }
+      :focus-visible {
+        outline: 3px solid var(--timbre);
+        outline-offset: 3px;
+      }
+      .saltar {
+        position: absolute;
+        left: -9999px;
+      }
+      .saltar:focus {
+        left: 1rem;
+        top: 1rem;
+        z-index: 100;
+        background: var(--blanco);
+        padding: 0.5rem 1rem;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          transition-duration: 1ms !important;
+        }
+      }
+
+      /* ===== Versión simple, 26 Dic 2026. Usa las variables de color y letra que ya existen. ===== */
+      html {
+        scroll-padding-top: 1rem;
+      }
+      h2 {
+        font-size: clamp(2rem, 5vw, 3rem);
+      }
+      .suave {
+        color: var(--grafito-suave);
+      }
+      .oculto {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: -1px;
+        padding: 0;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+        border: 0;
+      }
+      .seccion {
+        padding-block: clamp(3.75rem, 8vw, 6.5rem);
+      }
+      .seccion + .seccion {
+        border-top: 1px solid var(--renglon);
+      }
+
+      .btn {
+        gap: 0.6rem;
+      }
+      .btn svg {
+        flex: none;
+      }
+
+      /* Barra de arriba */
+      .barra {
+        padding-block: 0.5rem;
+      }
+      .barra__in {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+      .marca {
+        white-space: nowrap;
+        font-family: var(--f-display);
+        font-weight: 800;
+        font-size: 1.25rem;
+        letter-spacing: -0.02em;
+        color: var(--tinta);
+      }
+      .barra__link {
+        display: inline-flex;
+        align-items: center;
+        min-height: 48px;
+        padding-inline: 0.75rem;
+        margin-right: -0.75rem;
+        font-weight: 700;
+        text-decoration: underline;
+        text-decoration-color: var(--renglon);
+        text-decoration-thickness: 2px;
+        text-underline-offset: 0.3em;
+      }
+
+      /* Hoja de pedidos: el objeto de la marca, se repite en la revisión y en los precios */
+      .hoja {
+        position: relative;
+        margin: 0;
+        background: var(--blanco);
+        border: 1px solid var(--renglon);
+        border-radius: 6px;
+        padding: 1.1rem 1.1rem 1rem;
+        box-shadow:
+          0 1px 0 var(--renglon),
+          0 18px 40px -24px rgb(30 35 38 / 45%);
+      }
+      .hoja__cabeza {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 1rem;
+        padding-bottom: 0.55rem;
+        border-bottom: 2px solid var(--tinta);
+      }
+      .hoja__titulo {
+        font-family: var(--f-display);
+        font-weight: 700;
+        font-size: 1.15rem;
+        line-height: 1.2;
+        color: var(--tinta);
+      }
+      .hoja__folio {
+        font-size: 0.9rem;
+        color: var(--grafito-suave);
+      }
+      .hoja__tabla {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 1rem;
+      }
+      .hoja__tabla th {
+        text-align: left;
+        font-weight: 700;
+        font-size: 0.85rem;
+        color: var(--grafito-suave);
+        padding: 0.65rem 0.4rem 0.4rem 0;
+      }
+      .hoja__tabla td {
+        padding: 0.65rem 0.4rem 0.65rem 0;
+        border-top: 1px solid var(--renglon);
+        vertical-align: top;
+        line-height: 1.35;
+      }
+      .hoja__tabla tbody tr:first-child td {
+        border-top: 0;
+      }
+      .hoja__tabla .hoja__pedido {
+        color: var(--tinta);
+        font-weight: 700;
+      }
+      .hoja__tabla .hoja__estado {
+        color: var(--grafito-suave);
+        white-space: nowrap;
+      }
+      .hoja--pedidos {
+        padding-bottom: 4rem;
+      }
+      .hoja--pedidos .hoja__tabla {
+        border-bottom: 1px solid var(--renglon);
+      }
+      .timbre {
+        position: absolute;
+        right: 1rem;
+        bottom: 0.9rem;
+        padding: 0.3rem 0.75rem;
+        border: 3px solid var(--timbre);
+        border-radius: 6px;
+        color: var(--timbre);
+        font-family: var(--f-display);
+        font-weight: 800;
+        font-size: 1.25rem;
+        line-height: 1.3;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        transform: rotate(-6deg);
+      }
+      .timbre--chico {
+        font-size: 1.05rem;
+        bottom: 0.8rem;
+      }
+
+      /* 1. Portada */
+      .hero {
+        padding-block: clamp(1.25rem, 6vw, 5rem) clamp(3.5rem, 8vw, 6.5rem);
+      }
+      .hero__grid {
+        display: grid;
+        gap: 2.5rem;
+      }
+      .hero h1 {
+        font-size: clamp(2.4rem, 7.4vw, 4.4rem);
+        color: var(--grafito);
+      }
+      .hero__bajada {
+        margin-top: 1.1rem;
+        font-size: clamp(1.1rem, 2vw, 1.25rem);
+        line-height: 1.45;
+        text-wrap: balance;
+        color: var(--grafito-suave);
+      }
+      .hero .btn {
+        margin-top: 1.5rem;
+      }
+      .hero__nota {
+        margin-top: 0.75rem;
+        font-size: 1rem;
+        line-height: 1.45;
+        text-wrap: balance;
+        color: var(--grafito-suave);
+      }
+
+      /* 2. Revisión */
+      .revision {
+        background: var(--papel-2);
+        border-top: 1px solid var(--renglon);
+      }
+      .revision__grid {
+        display: grid;
+        gap: 2rem;
+      }
+      .revision__texto > * + * {
+        margin-top: 1rem;
+      }
+      .revision__texto > .btn {
+        margin-top: 1.5rem;
+      }
+      .chat {
+        margin: 0;
+        max-width: 27rem;
+      }
+      .chat__tu {
+        margin-left: 20%;
+        padding: 0.85rem 1rem 1rem;
+        border-radius: 16px 16px 4px 16px;
+        background: var(--tinta);
+        color: var(--blanco);
+        line-height: 1.4;
+      }
+      .chat__tu > p:first-child {
+        font-weight: 700;
+      }
+      .chat__campo {
+        margin-top: 0.5rem;
+        padding-bottom: 0.2rem;
+        border-bottom: 2px dotted rgb(255 255 255 / 65%);
+      }
+      .chat__hora {
+        margin-block: 0.8rem;
+        text-align: center;
+        max-width: none;
+        font-weight: 700;
+        font-size: 1rem;
+        color: var(--grafito);
+      }
+      .chat__yo {
+        margin-right: 14%;
+        padding-bottom: 3.9rem;
+        border-radius: 16px 16px 16px 4px;
+      }
+      .chat__fila {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        min-height: 3.1rem;
+        border-bottom: 1px solid var(--renglon);
+        font-weight: 700;
+        font-size: 1.15rem;
+        color: var(--tinta);
+      }
+      .chat__num {
+        width: 1.6rem;
+        font-family: var(--f-display);
+        font-weight: 800;
+        font-size: 2rem;
+        line-height: 1;
+        text-align: center;
+      }
+
+      /* 3. Precios: una sola hoja, un renglón por servicio */
+      .precios .suave {
+        margin-top: 0.6rem;
+      }
+      .orden {
+        list-style: none;
+        margin: 1.75rem 0 0;
+        padding: 0;
+        background: var(--blanco);
+        border: 1px solid var(--renglon);
+        border-top: 3px solid var(--tinta);
+        border-radius: 6px;
+      }
+      .orden__fila {
+        display: grid;
+        gap: 0.35rem;
+        padding: 1.25rem 1.1rem 0.6rem;
+      }
+      .orden__fila + .orden__fila {
+        border-top: 1px solid var(--renglon);
+      }
+      .orden__fila h3 {
+        font-size: 1.3rem;
+        line-height: 1.2;
+      }
+      .orden__precio {
+        font-family: var(--f-display);
+        font-weight: 800;
+        font-size: 2rem;
+        line-height: 1.1;
+        color: var(--tinta);
+        font-variant-numeric: tabular-nums;
+      }
+      .orden__precio span {
+        font-family: var(--f-body);
+        font-weight: 400;
+        font-size: 1rem;
+        color: var(--grafito-suave);
+      }
+      .orden__que > p {
+        line-height: 1.45;
+      }
+      .orden__que ul {
+        margin: 0;
+        padding: 0 0 1rem 1.15rem;
+        color: var(--grafito-suave);
+      }
+      .orden__que li {
+        padding-left: 0.15rem;
+      }
+      .orden__que li + li {
+        margin-top: 0.4rem;
+      }
+      .orden__sello {
+        display: inline-block;
+        margin-left: 0.4rem;
+        padding: 0.15rem 0.5rem;
+        border: 2px solid var(--timbre);
+        border-radius: 4px;
+        color: var(--timbre);
+        font-family: var(--f-body);
+        font-weight: 700;
+        font-size: 0.85rem;
+        line-height: 1.2;
+        letter-spacing: 0;
+        vertical-align: 0.15em;
+        transform: rotate(-3deg);
+      }
+
+      /* Desplegables */
+      summary {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        min-height: 48px;
+        cursor: pointer;
+        font-weight: 700;
+        color: var(--tinta);
+        list-style: none;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      summary::before {
+        content: '+';
+        content: '+' / '';
+        flex: none;
+        width: 1.1rem;
+        font-family: var(--f-display);
+        font-weight: 700;
+        font-size: 1.5rem;
+        line-height: 1;
+        text-align: center;
+      }
+      details[open] > summary::before {
+        content: '\2212';
+        content: '\2212' / '';
+      }
+      @media (hover: hover) and (pointer: fine) {
+        summary:hover {
+          text-decoration: underline;
+          text-underline-offset: 0.25em;
+        }
+      }
+
+      /* 4. Caso */
+      .caso__grid {
+        display: grid;
+        gap: 2rem;
+      }
+      .caso__texto > * + * {
+        margin-top: 0.8rem;
+      }
+      .caso__datos > * + * {
+        margin-top: 1.75rem;
+      }
+      .barras h3 {
+        font-family: var(--f-body);
+        font-size: 1rem;
+        line-height: 1.35;
+        letter-spacing: 0;
+      }
+      .barras dl {
+        margin: 0.6rem 0 0;
+      }
+      .barras dl > div,
+      .barras dd {
+        display: flex;
+        align-items: center;
+      }
+      .barras dl > div + div {
+        margin-top: 0.35rem;
+      }
+      .barras dt {
+        flex: none;
+        width: 6.2rem;
+        color: var(--grafito-suave);
+      }
+      .barras dd {
+        flex: 1;
+        margin: 0;
+      }
+      .barras__pista {
+        flex: 1;
+        display: block;
+      }
+      .barras__b {
+        display: block;
+        height: 1.6rem;
+        border: 2px solid var(--grafito-suave);
+        border-radius: 0 4px 4px 0;
+      }
+      .barras__n {
+        flex: none;
+        width: 5.2rem;
+        padding-left: 0.75rem;
+        font-family: var(--f-display);
+        font-weight: 700;
+        font-size: 1.25rem;
+        line-height: 1;
+        color: var(--grafito-suave);
+        font-variant-numeric: tabular-nums;
+      }
+      .barras__hoy dt {
+        font-weight: 700;
+        color: var(--grafito);
+      }
+      .barras__hoy .barras__n {
+        font-weight: 800;
+        font-size: 2.1rem;
+        color: var(--tinta);
+      }
+      .barras__hoy .barras__b {
+        height: 2.4rem;
+        border-color: var(--tinta);
+        background: var(--tinta);
+      }
+      .caso__fuente {
+        font-size: 0.9rem;
+        color: var(--grafito-suave);
+      }
+
+      /* 5. Dudas */
+      .dudas__grid {
+        display: grid;
+        gap: 1.25rem;
+      }
+      .dudas__lista {
+        border-bottom: 1px solid var(--renglon);
+      }
+      .dudas__lista details {
+        border-top: 1px solid var(--renglon);
+      }
+      .dudas__lista summary {
+        min-height: 56px;
+        font-size: 1.1rem;
+        line-height: 1.3;
+      }
+      .dudas__lista details > p {
+        padding: 0 0 1.1rem 1.7rem;
+        color: var(--grafito-suave);
+      }
+      .dudas__lista details > p + p {
+        margin-top: -0.4rem;
+      }
+
+      /* 6. Soy Shamir */
+      .yo {
+        background: var(--papel-2);
+      }
+      /* La foto se muestra entera, en su propia proporción: nunca se recorta. Solo hay un alto máximo. */
+      .yo__grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.75rem;
+      }
+      .yo__marco {
+        line-height: 0;
+      }
+      /* El ancho sale del alto máximo y de la proporción de la foto (2 a 3), más el marco. Así el navegador le guarda
+         el lugar antes de cargarla y la página no salta. */
+      .yo__foto {
+        --alto: 33rem;
+        --marco: calc(1rem + 2px);
+        width: min(100%, calc((var(--alto) - var(--marco)) * 2 / 3 + var(--marco)));
+        height: auto;
+        padding: 0.5rem;
+        background: var(--blanco);
+        border: 1px solid var(--renglon);
+        border-radius: 6px;
+      }
+      .yo__texto > p {
+        margin-top: 1rem;
+        font-size: clamp(1.0625rem, 2vw, 1.2rem);
+      }
+      .yo__acciones {
+        margin-top: 0.5rem;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.75rem 1.75rem;
+      }
+      .yo__acciones .enlace {
+        display: inline-flex;
+        align-items: center;
+        min-height: 48px;
+      }
+
+      .pie {
+        border-top: 2px solid var(--tinta);
+        padding-block: 2rem 2.5rem;
+        color: var(--grafito-suave);
+      }
+      .pie__marca {
+        max-width: none;
+        font-family: var(--f-display);
+        font-weight: 800;
+        font-size: 1.2rem;
+        color: var(--tinta);
+      }
+      .pie a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        text-decoration-color: var(--renglon);
+        text-underline-offset: 0.25em;
+      }
+
+      /* Celular: el botón acompaña abajo, sin tapar una esquina de la página */
+      @media (max-width: 859px) {
+        html {
+          scroll-padding-bottom: 6rem;
+        }
+        .solo-ancho {
+          display: none;
+        }
+        .hero .btn,
+        .fija .btn {
+          width: 100%;
+        }
+        .yo {
+          padding-bottom: 1.25rem;
+        }
+        .fija {
+          position: sticky;
+          bottom: 0;
+          z-index: 10;
+          padding: 0.7rem var(--gutter);
+          background: var(--papel-2);
+          border-top: 1px solid var(--renglon);
+        }
+      }
+      @media (max-width: 479px) {
+        .hoja__tabla th:nth-child(3),
+        .hoja__tabla td:nth-child(3) {
+          display: none;
+        }
+      }
+
+      /* Computador */
+      @media (min-width: 860px) {
+        .fija {
+          display: none;
+        }
+        .hero__grid,
+        .revision__grid,
+        .caso__grid,
+        .dudas__grid {
+          grid-template-columns: 7fr 5fr;
+          column-gap: clamp(2.5rem, 6vw, 5rem);
+          align-items: center;
+        }
+        .caso__grid,
+        .dudas__grid {
+          grid-template-columns: 5fr 7fr;
+          align-items: start;
+        }
+        .hoja--pedidos {
+          transform: rotate(1.2deg);
+        }
+        .orden__fila {
+          grid-template-columns: 13rem 11rem 1fr;
+          column-gap: 2rem;
+          align-items: baseline;
+          padding: 1.4rem 1.6rem 0.7rem;
+        }
+        .orden__precio span {
+          display: block;
+          margin-top: 0.3rem;
+        }
+        .orden__sello {
+          display: table;
+          margin: 0.6rem 0 0;
+        }
+        .yo__grid {
+          grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+          column-gap: clamp(2.5rem, 6vw, 5rem);
+          align-items: center;
+        }
+        .yo__foto {
+          --alto: 34rem;
+        }
+        .yo__acciones {
+          margin-top: 1.25rem;
+        }
+        .pie__in {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: baseline;
+          gap: 0.5rem 2.75rem;
+        }
+        .pie__marca {
+          width: 100%;
+        }
+      }
+
+      /* Los pedidos se anotan solos una vez al cargar. Sin JavaScript. */
+      @media (prefers-reduced-motion: no-preference) {
+        .hoja--pedidos tbody tr {
+          animation: anota 0.4s var(--ease-out) backwards;
+        }
+        .hoja--pedidos tbody tr:nth-child(1) {
+          animation-delay: 0.25s;
+        }
+        .hoja--pedidos tbody tr:nth-child(2) {
+          animation-delay: 0.45s;
+        }
+        .hoja--pedidos tbody tr:nth-child(3) {
+          animation-delay: 0.65s;
+        }
+        .hoja--pedidos .timbre {
+          animation: timbra 0.3s 1.05s var(--ease-out) backwards;
+        }
+      }
+      @keyframes anota {
+        from {
+          opacity: 0;
+          transform: translateX(-10px);
+        }
+      }
+      @keyframes timbra {
+        from {
+          opacity: 0;
+          transform: rotate(-16deg) scale(1.4);
+        }
+      }
